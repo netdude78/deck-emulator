@@ -138,11 +138,11 @@ You need Xcode.
 The network protocol was tested against a real Elgato Network Dock with a Stream Deck XL, and verified against packet captures of them: the
 tests compare what this app sends with what the real dock sent. The other decks follow the library and were not compared with real hardware.
 
-The notices of these projects are in [LICENSE.md](LICENSE.md). The app bundles no third-party libraries: it uses only Swift and Apple's system
+The notices of these projects are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The app bundles no third-party libraries: it uses only Swift and Apple's system
 frameworks.
 
 ## License
 
-Copyright (c) 2026 David Stoll. Free to use, change and share under the MIT License, see [LICENSE.md](LICENSE.md).
+Copyright (c) 2026 David Stoll. Free to use, change and share under the [MIT License](LICENSE).
 
 This is an independent project, not affiliated with or endorsed by Bitfocus or Elgato. Stream Deck is a trademark of its owner.

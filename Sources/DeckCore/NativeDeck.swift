@@ -4,7 +4,7 @@ import ImageIO
 
 // The device side of Elgato's network protocol: what a Stream Deck Studio, or an Elgato Network Dock with a deck in it, answers, shows and
 // reports. Written from a packet capture of a real Network Dock with an XL, and from the controller side in @elgato-stream-deck/tcp and
-// /core (https://github.com/Julusian/node-elgato-stream-deck), MIT License, Copyright (c) 2021, 2024 Julian Waller. See LICENSE.md.
+// /core (https://github.com/Julusian/node-elgato-stream-deck), MIT License, Copyright (c) 2021, 2024 Julian Waller. See THIRD_PARTY_NOTICES.md.
 
 extension DeckModel {
     /// Where a Studio and a Network Dock listen.

@@ -1,7 +1,7 @@
 import Foundation
 
 /// One message of the protocol network Stream Decks speak: a header of 16 bytes, then what would go over USB. The format follows
-/// @elgato-stream-deck/tcp (MIT License, Copyright (c) 2024 Julian Waller, see LICENSE.md), where it is called "cora".
+/// @elgato-stream-deck/tcp (MIT License, Copyright (c) 2024 Julian Waller, see THIRD_PARTY_NOTICES.md), where it is called "cora".
 public struct Frame: Equatable {
     /// for the deck itself, not for the dock or the network part of a Studio in front of it
     public static let verbatim: UInt16 = 0x8000

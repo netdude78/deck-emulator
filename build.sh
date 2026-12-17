@@ -8,7 +8,7 @@ BIN=$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)
 APP="dist/Deck Emulator.app"
 rm -rf "$APP" && mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" .build/icon.iconset
 cp "$BIN/DeckEmulator" "$APP/Contents/MacOS/DeckEmulator"
-cp LICENSE.md "$APP/Contents/Resources/LICENSE.md"
+cp LICENSE THIRD_PARTY_NOTICES.md "$APP/Contents/Resources/"
 swift tools/icon.swift .build/icon.iconset
 iconutil -c icns .build/icon.iconset -o "$APP/Contents/Resources/AppIcon.icns"
 cat > "$APP/Contents/Info.plist" <<P
